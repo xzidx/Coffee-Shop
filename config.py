@@ -1,0 +1,9 @@
+BOT_TOKEN = "8925269022:AAFGJSa5n5-CaErhki1a9lb1elwhgJffh7A"
+OWNER_ID = 6025952700
+
+SHOP_NAME = "☕ Coffee Shop Order & Menu"
+CURRENCY_SYMBOL = "$"
+
+PAYMENT_BANK_NAME = "ACLEDA Bank / Any Bank (KHQR)"
+PAYMENT_ACCOUNT_NAME = "CHANN SAMNANG"
+DB_PATH = "coffeeshop.db"
